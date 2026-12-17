@@ -291,3 +291,7 @@ sitio/          el sitio publicado (ver sitio/README.md)
   usuario y leyendo el texto alternativo de cada publicación.
 - En la nube, la red del entorno bloquea varios dominios (sumas.com.co, patriciaherrera.co,
   luxhaven.co, agentimage.com, luxurypresence.com, entre otros); solo se ven por el buscador.
+
+
+## 2026-12-17 — Mudanza a stick-industries
+El repo pasó a la organización `stick-industries` (orden del Señor Stick: todo lo de GitHub Pages va ahí). Se queda ahí por decisión suya. Dirección nueva: **https://stick-industries.github.io/web-hugo-sanchez-broker/** (Pages por workflow, sigue igual); la vieja redirige conservando la ruta `#/...` desde un repo-aviso en ZafiroSad. `origin` local actualizado.
